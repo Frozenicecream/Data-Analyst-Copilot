@@ -1,0 +1,21 @@
+order_id,order_date,customer,product,category,quantity,unit_price,revenue,region
+  1,2025-01-03,Alice,Phone,Electronics,1,699,699,North
+  2,2025-01-05,Bob,T-Shirt,Apparel,3,20,60,West
+  3,2025-01-07,Carol,Vacuum,Home,1,129,129,East
+  4,2025-01-10,Dave,Laptop,Electronics,1,1299,1299,South
+  5,2025-01-12,Eve,Mug,Home,4,12,48,North
+  6,2025-01-15,Frank,Headphones,Electronics,2,199,398,West
+  7,2025-01-18,Gina,Jeans,Apparel,1,49,49,East
+  8,2025-01-20,Hank,Blender,Home,1,89,89,South
+  9,2025-02-02,Ian,Tablet,Electronics,1,499,499,North
+  10,2025-02-05,Jill,Dress,Apparel,2,75,150,West
+  11,2025-02-08,Kyle,Toaster,Home,1,39,39,East
+  12,2025-02-11,Liz,Monitor,Electronics,1,229,229,South
+  13,2025-02-14,Mike,Plate Set,Home,2,25,50,North
+  14,2025-02-17,Nia,Sneakers,Apparel,1,89,89,West
+  15,2025-02-20,Owen,Speaker,Electronics,2,149,298,East
+  16,2025-02-23,Pam,Knife Set,Home,1,59,59,South
+  17,2025-03-01,Quinn,Smartwatch,Electronics,1,299,299,North
+  18,2025-03-03,Raj,Hat,Apparel,2,25,50,West
+  19,2025-03-05,Sue,Coffee Maker,Home,1,99,99,East
+  20,2025-03-07,Ted,Keyboard,Electronics,1,119,119,South
